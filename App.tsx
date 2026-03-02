@@ -45,8 +45,6 @@ export default function App() {
         iso_date: todayIsoDate(),
         market,
         federation,
-        // jos API tukee hakua serverillä, lisää tähän esim:
-        // q: query.trim(),
       },
       controller.signal
     )
